@@ -2,7 +2,7 @@
 
 Personal academic website of **Ferhat Ozgur Catak**, Professor of Cyber Security at the University of Stavanger (UiS), Norway. Research areas: penetration testing and malware analysis, quantum technologies for security, and trustworthy AI.
 
-Plain static HTML served by GitHub Pages from the `master` branch (custom domain in `CNAME`). No build step, no frameworks; the only script is Google Analytics.
+Plain static HTML served by GitHub Pages from the `master` branch (custom domain in `CNAME`). No build step, no frameworks; the only scripts are Google Analytics and `assets/js/visitor-network.js`, which adds the visitor's network name (via IPinfo Lite) to GA4 as the user properties `visitor_org` and `visitor_domain`.
 
 ## Structure
 
