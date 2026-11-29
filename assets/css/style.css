@@ -70,7 +70,7 @@ main.wrap { padding-top: 36px; padding-bottom: 56px; }
 .profiles li { margin: 0; }
 
 /* Cards */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
 .card h3 { margin-top: 0; }
 .card p { margin-bottom: .6em; }

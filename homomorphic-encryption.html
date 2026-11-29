@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homomorphic Encryption – Ferhat Ozgur Catak</title>
+  <meta name="description" content="Homomorphic encryption research by Ferhat Ozgur Catak: machine learning on encrypted data, privacy-preserving federated learning and secure multi-party computation.">
+  <link rel="canonical" href="https://www.ozgurcatak.net/homomorphic-encryption.html">
+  <meta name="author" content="Ferhat Ozgur Catak">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ferhat Ozgur Catak">
+  <meta property="og:title" content="Homomorphic encryption – Ferhat Ozgur Catak">
+  <meta property="og:description" content="Homomorphic encryption research by Ferhat Ozgur Catak: machine learning on encrypted data, privacy-preserving federated learning and secure multi-party computation.">
+  <meta property="og:url" content="https://www.ozgurcatak.net/homomorphic-encryption.html">
+  <meta property="og:image" content="https://www.ozgurcatak.net/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ferhat Ozgur Catak, Professor of Cyber Security at the University of Stavanger">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ozgurcatak">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text profile for AI assistants">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "dateModified": "2026-11-29",
+        "@id": "https://www.ozgurcatak.net/homomorphic-encryption.html",
+        "url": "https://www.ozgurcatak.net/homomorphic-encryption.html",
+        "name": "Homomorphic encryption and privacy-preserving computation",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.ozgurcatak.net/#person",
+          "name": "Ferhat Ozgur Catak",
+          "url": "https://www.ozgurcatak.net/"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Homomorphic encryption",
+            "sameAs": "https://en.wikipedia.org/wiki/Homomorphic_encryption"
+          },
+          {
+            "@type": "Thing",
+            "name": "Secure multi-party computation",
+            "sameAs": "https://en.wikipedia.org/wiki/Secure_multi-party_computation"
+          },
+          {
+            "@type": "Thing",
+            "name": "Federated learning",
+            "sameAs": "https://en.wikipedia.org/wiki/Federated_learning"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Secure federated learning via neural cryptography with homomorphic operations",
+            "name": "Secure federated learning via neural cryptography with homomorphic operations",
+            "datePublished": "2025",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Discover Artificial Intelligence"
+            },
+            "sameAs": "https://doi.org/10.1007/s44163-025-00630-0",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.1007/s44163-025-00630-0"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Espen Sele"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Jungwon Seo"
+              },
+              {
+                "@type": "Person",
+                "name": "Murat Kuzlu"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "A practical implementation of medical privacy-preserving federated learning using multi-key homomorphic encryption and Flower framework",
+            "name": "A practical implementation of medical privacy-preserving federated learning using multi-key homomorphic encryption and Flower framework",
+            "datePublished": "2023",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Cryptography"
+            },
+            "sameAs": "https://doi.org/10.3390/cryptography7040048",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.3390/cryptography7040048"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Ivar Walskaar"
+              },
+              {
+                "@type": "Person",
+                "name": "Minh Christian Tran"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "BFV-based homomorphic encryption for privacy-preserving CNN models",
+            "name": "BFV-based homomorphic encryption for privacy-preserving CNN models",
+            "datePublished": "2022",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Cryptography"
+            },
+            "sameAs": "https://doi.org/10.3390/cryptography6030034",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.3390/cryptography6030034"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Febrianti Wibawa"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Salih Sarp"
+              },
+              {
+                "@type": "Person",
+                "name": "Murat Kuzlu"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Homomorphic encryption and federated learning based privacy-preserving CNN training: COVID-19 detection use-case",
+            "name": "Homomorphic encryption and federated learning based privacy-preserving CNN training: COVID-19 detection use-case",
+            "datePublished": "2022",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "European Interdisciplinary Cybersecurity Conference (EICC)"
+            },
+            "sameAs": "https://doi.org/10.1145/3528580.3532845",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.1145/3528580.3532845"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Febrianti Wibawa"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Murat Kuzlu"
+              },
+              {
+                "@type": "Person",
+                "name": "Salih Sarp"
+              },
+              {
+                "@type": "Person",
+                "name": "Ümit Cali"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Practical implementation of privacy preserving clustering methods using a partially homomorphic encryption algorithm",
+            "name": "Practical implementation of privacy preserving clustering methods using a partially homomorphic encryption algorithm",
+            "datePublished": "2020",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Electronics"
+            },
+            "sameAs": "https://doi.org/10.3390/electronics9020229",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.3390/electronics9020229"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Ismail Aydin"
+              },
+              {
+                "@type": "Person",
+                "name": "Ogerta Elezaj"
+              },
+              {
+                "@type": "Person",
+                "name": "Sule Yildirim Yayilgan"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "A privacy-preserving fully homomorphic encryption and parallel computation based biometric data matching",
+            "name": "A privacy-preserving fully homomorphic encryption and parallel computation based biometric data matching",
+            "datePublished": "2020",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Preprints.org"
+            },
+            "sameAs": "https://doi.org/10.20944/preprints202007.0658.v1",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.20944/preprints202007.0658.v1"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Sule Yildirim Yayilgan"
+              },
+              {
+                "@type": "Person",
+                "name": "Mohamed Abomhara"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "CPP-ELM: cryptographically privacy-preserving extreme learning machine for cloud systems",
+            "name": "CPP-ELM: cryptographically privacy-preserving extreme learning machine for cloud systems",
+            "datePublished": "2018",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "International Journal of Computational Intelligence Systems"
+            },
+            "sameAs": "https://doi.org/10.2991/ijcis.11.1.3",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.2991/ijcis.11.1.3"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              },
+              {
+                "@type": "Person",
+                "name": "Ahmet Fatih Mustaçoğlu"
+              }
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Secure multi-party computation based privacy preserving extreme learning machine algorithm over vertically distributed data",
+            "name": "Secure multi-party computation based privacy preserving extreme learning machine algorithm over vertically distributed data",
+            "datePublished": "2015",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Lecture Notes in Computer Science"
+            },
+            "sameAs": "https://doi.org/10.1007/978-3-319-26535-3_39",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.1007/978-3-319-26535-3_39"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "@id": "https://www.ozgurcatak.net/#person",
+                "name": "Ferhat Ozgur Catak",
+                "url": "https://www.ozgurcatak.net/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.ozgurcatak.net/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Homomorphic encryption and privacy-preserving computation",
+            "item": "https://www.ozgurcatak.net/homomorphic-encryption.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FW8MWV7WQC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FW8MWV7WQC');
+  </script>
+  <script src="assets/js/visitor-network.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Ferhat Ozgur Catak</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./#research" aria-current="page">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="software.html">Software &amp; Data</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <p class="breadcrumb"><a href="./">Home</a> / Homomorphic encryption</p>
+      <h1>Homomorphic encryption and privacy-preserving computation</h1>
+      <p class="lead">Homomorphic encryption lets a computer work on data while it stays encrypted. A hospital can send encrypted records to the cloud, a model can be trained or run on them, and only the data owner can read the result. My work makes this practical for machine learning and data analysis, and combines it with federated learning and secure multi-party computation.</p>
+
+      <h2>Focus</h2>
+      <ul>
+        <li><strong>Machine learning on encrypted data.</strong> Training and running neural networks such as CNNs on homomorphically encrypted inputs, for example with the BFV scheme, and measuring the cost in accuracy and run time.</li>
+        <li><strong>Privacy-preserving federated learning.</strong> Protecting model updates with multi-key homomorphic encryption and neural cryptography, so the server that combines them never sees any single client's contribution. Applications include medical data and COVID-19 detection.</li>
+        <li><strong>Privacy-preserving data analysis.</strong> Clustering, classification and biometric matching on encrypted data using partially and fully homomorphic encryption, with parallel computation to keep it fast enough to use.</li>
+        <li><strong>Secure multi-party computation.</strong> Letting several organisations learn a joint model, such as an extreme learning machine or a PageRank score, without sharing their raw data.</li>
+        <li><strong>Homomorphic encryption in the post-quantum era.</strong> Modern homomorphic schemes rest on the same lattice problems (learning with errors) as post-quantum standards such as ML-KEM. I study how to combine them with post-quantum key exchange in federated systems.</li>
+      </ul>
+
+      <h2>Why it matters</h2>
+      <p>Health, energy and telecom data are often too sensitive to share, which blocks useful analysis and AI. Homomorphic encryption removes the need to trust whoever runs the computation. The open problems are speed, ciphertext size and noise management, and these decide whether a privacy-preserving design can leave the lab.</p>
+
+      <h2>Students and collaboration</h2>
+      <p>I supervise MSc and PhD projects that combine homomorphic encryption with federated learning and post-quantum cryptography, and welcome joint projects with partners in health and critical infrastructure. Write to <a href="mailto:f.ozgur.catak@uis.no">f.ozgur.catak@uis.no</a>.</p>
+
+      <h2>Selected publications</h2>
+      <ul class="works">
+        <li><span class="title"><a href="https://doi.org/10.1007/s44163-025-00630-0">Secure federated learning via neural cryptography with homomorphic operations</a></span><br><span class="meta">E. Sele, F. Ö. Çatak, J. Seo, M. Kuzlu · Discover Artificial Intelligence, 2025</span></li>
+        <li><span class="title"><a href="https://doi.org/10.3390/cryptography7040048">A practical implementation of medical privacy-preserving federated learning using multi-key homomorphic encryption and Flower framework</a></span><br><span class="meta">I. Walskaar, M. C. Tran, F. Ö. Çatak · Cryptography, 2023</span></li>
+        <li><span class="title"><a href="https://doi.org/10.3390/cryptography6030034">BFV-based homomorphic encryption for privacy-preserving CNN models</a></span><br><span class="meta">F. Wibawa, F. Ö. Çatak, S. Sarp, M. Kuzlu · Cryptography, 2022</span></li>
+        <li><span class="title"><a href="https://doi.org/10.1145/3528580.3532845">Homomorphic encryption and federated learning based privacy-preserving CNN training: COVID-19 detection use-case</a></span><br><span class="meta">F. Wibawa, F. Ö. Çatak, M. Kuzlu, S. Sarp, Ü. Cali · European Interdisciplinary Cybersecurity Conference (EICC), 2022</span></li>
+        <li><span class="title"><a href="https://doi.org/10.3390/electronics9020229">Practical implementation of privacy preserving clustering methods using a partially homomorphic encryption algorithm</a></span><br><span class="meta">F. Ö. Çatak, I. Aydin, O. Elezaj, S. Yildirim Yayilgan · Electronics, 2020</span></li>
+        <li><span class="title"><a href="https://doi.org/10.20944/preprints202007.0658.v1">A privacy-preserving fully homomorphic encryption and parallel computation based biometric data matching</a></span><br><span class="meta">F. Ö. Çatak, S. Yildirim Yayilgan, M. Abomhara · Preprints.org, 2020</span></li>
+        <li><span class="title"><a href="https://doi.org/10.2991/ijcis.11.1.3">CPP-ELM: cryptographically privacy-preserving extreme learning machine for cloud systems</a></span><br><span class="meta">F. Ö. Çatak, A. F. Mustaçoğlu · International Journal of Computational Intelligence Systems, 2018</span></li>
+        <li><span class="title"><a href="https://doi.org/10.1007/978-3-319-26535-3_39">Secure multi-party computation based privacy preserving extreme learning machine algorithm over vertically distributed data</a></span><br><span class="meta">F. Ö. Çatak · Lecture Notes in Computer Science, 2015</span></li>
+      </ul>
+      <p><a href="publications.html">All publications →</a></p>
+      <nav class="see-also" aria-label="Research areas">
+        <p><strong>Research areas:</strong> <a href="penetration-testing-malware-analysis.html">Penetration testing and malware analysis</a> · <a href="homomorphic-encryption.html">Homomorphic encryption</a> · <a href="quantum-technologies-for-security.html">Quantum technologies for security</a> · <a href="trustworthy-ai.html">Trustworthy AI</a></p>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Ferhat Ozgur Catak · Professor of Cyber Security · Department of Electrical Engineering and Computer Science, University of Stavanger, 4036 Stavanger, Norway</p>
+      <p><a href="mailto:f.ozgur.catak@uis.no">f.ozgur.catak@uis.no</a> · <a href="https://scholar.google.com/citations?user=qPzUoDYAAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://orcid.org/0000-0002-2434-9966" rel="me">ORCID</a> · <a href="https://github.com/ocatak" rel="me">GitHub</a> · <a href="https://www.linkedin.com/in/ozgurcatak/" rel="me">LinkedIn</a></p>
+      <p>© 2026 Ferhat Ozgur Catak · Last updated 29 November 2026 · Visitor statistics by Google Analytics · IP data by <a href="https://ipinfo.io">IPinfo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # ozgurcatak.net
 
-Personal academic website of **Ferhat Ozgur Catak**, Professor of Cyber Security at the University of Stavanger (UiS), Norway. Research areas: penetration testing and malware analysis, quantum technologies for security, and trustworthy AI.
+Personal academic website of **Ferhat Ozgur Catak**, Professor of Cyber Security at the University of Stavanger (UiS), Norway. Research areas: penetration testing and malware analysis, homomorphic encryption, quantum technologies for security, and trustworthy AI.
 
 Plain static HTML served by GitHub Pages from the `master` branch (custom domain in `CNAME`). No build step, no frameworks; the only scripts are Google Analytics and `assets/js/visitor-network.js`, which adds the visitor's network name (via IPinfo Lite) to GA4 as the user properties `visitor_org` and `visitor_domain`.
 
@@ -9,8 +9,9 @@ Plain static HTML served by GitHub Pages from the `master` branch (custom domain
 ```
 index.html                                 Home: intro, research areas, selected work, teaching
 penetration-testing-malware-analysis.html  Research area 1 (incl. Mal-API-2019 dataset)
-quantum-technologies-for-security.html     Research area 2 (incl. QuantumUQ)
-trustworthy-ai.html                        Research area 3 (incl. book)
+homomorphic-encryption.html                Research area 2 (privacy-preserving computation)
+quantum-technologies-for-security.html     Research area 3 (incl. QuantumUQ)
+trustworthy-ai.html                        Research area 4 (incl. book)
 publications.html                          Full publication list (generated, see below)
 software.html                              Research software and datasets
 teaching.html                              Courses and supervision

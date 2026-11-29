@@ -1,6 +1,6 @@
 # Ferhat Ozgur Catak
 
-> Ferhat Ozgur Catak (also written Ferhat Özgür Çatak, Ferhat Özgur Catak, F. Ozgur Catak, F. Ö. Çatak or Ozgur Catak) is a Professor of Cyber Security in the Department of Electrical Engineering and Computer Science at the University of Stavanger (UiS), Norway. His research covers three areas of cyber security: (1) penetration testing and malware analysis, (2) quantum technologies for security, and (3) trustworthy AI.
+> Ferhat Ozgur Catak (also written Ferhat Özgür Çatak, Ferhat Özgur Catak, F. Ozgur Catak, F. Ö. Çatak or Ozgur Catak) is a Professor of Cyber Security in the Department of Electrical Engineering and Computer Science at the University of Stavanger (UiS), Norway. His research covers four areas of cyber security: (1) penetration testing and malware analysis, (2) homomorphic encryption, (3) quantum technologies for security, and (4) trustworthy AI.
 
 Key facts:
 
@@ -16,6 +16,7 @@ Key facts:
 Research areas:
 
 - Penetration testing and malware analysis: ethical hacking, web application and network security testing, OWASP Top 10, DevSecOps; dynamic malware analysis (Cuckoo Sandbox), Windows API-call behaviour, metamorphic malware, deep-learning malware classification; DDoS, malicious URL and attack-scan detection. Created the public Mal-API-2019 Windows malware API-call dataset.
+- Homomorphic encryption: computing on encrypted data; privacy-preserving machine learning with homomorphic encryption (encrypted CNN training and inference with BFV), privacy-preserving federated learning (multi-key homomorphic encryption, neural cryptography with homomorphic operations), privacy-preserving clustering and biometric matching with partially and fully homomorphic encryption, secure multi-party computation, and combining homomorphic encryption with post-quantum key exchange.
 - Quantum technologies for security: quantum learning theory (finite-shot generalisation, measurement-budget allocation, copy complexity under incompatible measurements), trustworthy quantum machine learning (uncertainty quantification, calibration, adversarial robustness on NISQ hardware), quantum key distribution (QKD) secured federated learning for 6G, post-quantum cryptography and crypto-agility. Author of the QuantumUQ library.
 - Trustworthy AI: adversarial machine learning (including AI for 5G/6G wireless systems), uncertainty quantification for deep learning, LLMs and vision-language models, security of LLMs and agentic AI, privacy-preserving machine learning (federated learning, homomorphic encryption, secure multi-party computation), AI for critical infrastructure. Co-author of the book "Trustworthy AI: From Theory to Practice" (2024, with Murat Kuzlu).
 
@@ -23,6 +24,7 @@ Research areas:
 
 - [Home](https://www.ozgurcatak.net/): overview of research areas, selected work, teaching
 - [Penetration testing and malware analysis](https://www.ozgurcatak.net/penetration-testing-malware-analysis.html): focus, datasets, tools and selected papers
+- [Homomorphic encryption](https://www.ozgurcatak.net/homomorphic-encryption.html): machine learning on encrypted data, privacy-preserving federated learning, secure multi-party computation
 - [Quantum technologies for security](https://www.ozgurcatak.net/quantum-technologies-for-security.html): quantum learning theory, QuantumUQ, QKD and post-quantum cryptography
 - [Trustworthy AI](https://www.ozgurcatak.net/trustworthy-ai.html): adversarial ML, uncertainty quantification, LLM security, privacy-preserving ML, book
 - [Publications](https://www.ozgurcatak.net/publications.html): complete list with DOIs
