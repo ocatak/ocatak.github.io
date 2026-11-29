@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuantumUQ: Uncertainty Quantification for Quantum Machine Learning – Ferhat Ozgur Catak</title>
+  <meta name="description" content="QuantumUQ is an open-source Python library by Ferhat Ozgur Catak for uncertainty quantification and calibration in quantum machine learning with Qiskit and PennyLane.">
+  <link rel="canonical" href="https://www.ozgurcatak.net/quantumuq.html">
+  <meta name="author" content="Ferhat Ozgur Catak">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ferhat Ozgur Catak">
+  <meta property="og:title" content="QuantumUQ – uncertainty quantification for quantum ML">
+  <meta property="og:description" content="QuantumUQ is an open-source Python library by Ferhat Ozgur Catak for uncertainty quantification and calibration in quantum machine learning with Qiskit and PennyLane.">
+  <meta property="og:url" content="https://www.ozgurcatak.net/quantumuq.html">
+  <meta property="og:image" content="https://www.ozgurcatak.net/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ferhat Ozgur Catak, Professor of Cyber Security at the University of Stavanger">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ozgurcatak">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text profile for AI assistants">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 1.2em 0 .6em; }
+    .chart-panel { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 14px 6px; }
+    .chart-panel figcaption { font-size: .9rem; line-height: 1.4; margin-bottom: 6px; }
+    .chart-panel figcaption span { color: var(--muted); }
+    .chart-panel svg { width: 100%; height: auto; display: block; }
+    .chart-panel .grid { stroke: var(--border); stroke-width: 1; }
+    .chart-panel .axis { stroke: var(--muted); stroke-width: 1; }
+    .chart-panel .tick { fill: var(--muted); font-size: 12px; }
+    .chart-panel .val { fill: var(--text); font-size: 12.5px; font-weight: 600; }
+    .chart-panel .line { fill: none; stroke: var(--accent-text); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .chart-panel .dot { fill: var(--accent-text); stroke: var(--surface); stroke-width: 2; }
+    .chart-panel .hit { fill: transparent; }
+    .chart-panel .pt:hover .dot { r: 6.5; }
+    pre.code { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; overflow-x: auto; font-size: .84rem; line-height: 1.5; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    p code, li code { background: var(--accent-weak); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+    @media (max-width: 720px) { .charts { grid-template-columns: 1fr; } }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://www.ozgurcatak.net/quantumuq.html#software",
+        "name": "QuantumUQ",
+        "alternateName": "quantumuq",
+        "description": "QuantumUQ is an open-source Python library by Ferhat Ozgur Catak for uncertainty quantification and calibration in quantum machine learning with Qiskit and PennyLane.",
+        "url": "https://www.ozgurcatak.net/quantumuq.html",
+        "codeRepository": "https://github.com/ocatak/QuantumUQ",
+        "programmingLanguage": "Python",
+        "runtimePlatform": [
+          "Qiskit",
+          "PennyLane"
+        ],
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.ozgurcatak.net/#person",
+          "name": "Ferhat Ozgur Catak",
+          "url": "https://www.ozgurcatak.net/"
+        },
+        "creator": {
+          "@type": "Person",
+          "@id": "https://www.ozgurcatak.net/#person",
+          "name": "Ferhat Ozgur Catak",
+          "url": "https://www.ozgurcatak.net/"
+        },
+        "sameAs": [
+          "https://github.com/ocatak/QuantumUQ",
+          "https://pypi.org/project/quantumuq/",
+          "https://quantumuq.readthedocs.io/"
+        ],
+        "keywords": [
+          "uncertainty quantification",
+          "quantum machine learning",
+          "calibration",
+          "expected calibration error",
+          "shot noise",
+          "Qiskit",
+          "PennyLane"
+        ],
+        "citation": {
+          "@type": "ScholarlyArticle",
+          "name": "QuantumUQ: a library for uncertainty quantification in quantum machine learning",
+          "headline": "QuantumUQ: a library for uncertainty quantification in quantum machine learning",
+          "datePublished": "2026",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Nordic Machine Intelligence"
+          },
+          "sameAs": "https://doi.org/10.5617/nmi.13217",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.5617/nmi.13217"
+          },
+          "author": [
+            {
+              "@type": "Person",
+              "@id": "https://www.ozgurcatak.net/#person",
+              "name": "Ferhat Ozgur Catak",
+              "url": "https://www.ozgurcatak.net/"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.ozgurcatak.net/quantumuq.html",
+        "url": "https://www.ozgurcatak.net/quantumuq.html",
+        "name": "QuantumUQ: Uncertainty Quantification for Quantum Machine Learning",
+        "dateModified": "2026-11-29",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.ozgurcatak.net/#person",
+          "name": "Ferhat Ozgur Catak",
+          "url": "https://www.ozgurcatak.net/"
+        },
+        "about": {
+          "@id": "https://www.ozgurcatak.net/quantumuq.html#software"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.ozgurcatak.net/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Software and data",
+            "item": "https://www.ozgurcatak.net/software.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "QuantumUQ",
+            "item": "https://www.ozgurcatak.net/quantumuq.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FW8MWV7WQC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FW8MWV7WQC');
+  </script>
+  <script src="assets/js/visitor-network.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Ferhat Ozgur Catak</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./#research">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="software.html" aria-current="page">Software &amp; Data</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <p class="breadcrumb"><a href="./">Home</a> / <a href="software.html">Software &amp; Data</a> / QuantumUQ</p>
+      <h1>QuantumUQ: uncertainty quantification for quantum machine learning</h1>
+      <p class="lead">QuantumUQ is an open-source Python library that measures how much you can trust a quantum machine learning model's predictions: shot noise, model uncertainty, calibration and noise sensitivity, with the same interface for <strong>Qiskit</strong> and <strong>PennyLane</strong>. It is written by Ferhat Ozgur Catak, MIT-licensed, and listed in the IBM Qiskit ecosystem.</p>
+      <p><a href="https://github.com/ocatak/QuantumUQ">GitHub</a> · <a href="https://pypi.org/project/quantumuq/">PyPI</a> · <a href="https://quantumuq.readthedocs.io/">Documentation</a> · <a href="https://doi.org/10.5617/nmi.13217">Paper (Nordic Machine Intelligence, 2026)</a></p>
+
+      <pre class="code"><code>pip install quantumuq
+pip install "quantumuq[aer]"   # optional Qiskit Aer support</code></pre>
+
+      <h2>Worked example: is my quantum classifier's confidence reliable?</h2>
+      <p>A quantum classifier outputs probabilities estimated from a finite number of measurement shots. Two different things can go wrong with them: the estimate can be <em>noisy</em> (too few shots), and the model can be <em>miscalibrated</em> (its confidence does not match how often it is right). The question is which one you have, because more shots only fix the first.</p>
+      <p>The script below trains QuantumUQ's small reference classifier (2 qubits, 2 layers) on the two-moons dataset in PennyLane, then re-measures the same trained model on 45 test points at 100, 1,000 and 10,000 shots, using <code>ShotBootstrap</code> for measurement uncertainty and <code>ece</code>, <code>brier</code> and <code>nll</code> for calibration.</p>
+      <pre class="code"><code>&quot;&quot;&quot;Is my quantum classifier&#x27;s confidence reliable?
+
+Worked example from https://www.ozgurcatak.net/quantumuq.html
+Requires: pip install quantumuq pennylane   (tested with QuantumUQ 0.4.1, PennyLane 0.45.1, Python 3.12)
+&quot;&quot;&quot;
+import numpy as np
+from quantumuq import wrap_qnode, ShotBootstrap, ece, brier, nll
+from quantumuq.benchmarks.datasets import load_moons
+from quantumuq.benchmarks.models import train_pennylane_vqc
+
+# 1. Data: two-moons (200 points), subsample 150, 70/30 train/test split, fixed seed
+data = load_moons(random_state=0)
+rng = np.random.default_rng(0)
+keep = rng.choice(len(data.X), 150, replace=False)
+X, y = data.X[keep], data.y[keep]
+perm = rng.permutation(len(X))
+test, train = perm[:45], perm[45:]
+
+# 2. Train QuantumUQ&#x27;s reference variational classifier (2 qubits, 2 layers) in PennyLane
+qnode, params, postprocess = train_pennylane_vqc(X[train], y[train], seed=0)
+predictor = wrap_qnode(qnode, task=&quot;classification&quot;, n_classes=2,
+                       params=params, postprocess=postprocess)
+
+# Cross-entropy cannot tell the two class labels apart, so training may converge
+# with them swapped. Detect that once on the training set (as run_benchmark does).
+p_train = predictor.with_uq(ShotBootstrap(n_samples=1, shots=1000, seed=0)).predict_dist(X[train]).mean
+swap = (p_train.argmax(1) == y[train]).mean() &lt; 0.5
+
+# 3. Re-measure the same trained model at three shot budgets
+print(f&quot;{&#x27;shots&#x27;:&gt;6} {&#x27;accuracy&#x27;:&gt;9} {&#x27;mean conf&#x27;:&gt;9} {&#x27;ECE&#x27;:&gt;6} {&#x27;Brier&#x27;:&gt;6} {&#x27;NLL&#x27;:&gt;6} {&#x27;shot std&#x27;:&gt;9}&quot;)
+for shots in (100, 1_000, 10_000):
+    dist = predictor.with_uq(ShotBootstrap(n_samples=8, shots=shots, seed=0)).predict_dist(X[test])
+    p = dist.mean[:, ::-1] if swap else dist.mean
+    acc = (p.argmax(1) == y[test]).mean()
+    print(f&quot;{shots:&gt;6} {acc:&gt;9.2f} {p.max(1).mean():&gt;9.2f} {ece(y[test], p):&gt;6.3f} &quot;
+          f&quot;{brier(y[test], p):&gt;6.3f} {nll(y[test], p):&gt;6.3f} {dist.std.mean():&gt;9.4f}&quot;)
+</code></pre>
+      <p class="muted">Download: <a href="assets/code/quantumuq-reliability-example.py">quantumuq-reliability-example.py</a>. Runs in about two minutes on a laptop CPU.</p>
+
+      <h3>Result</h3>
+      <div class="charts">
+        <figure class="chart-panel"><figcaption><strong>Measurement uncertainty</strong><br><span>ShotBootstrap spread of the predicted probability (lower = more precise)</span></figcaption><svg viewBox="0 0 420 230" role="img" aria-labelledby="c1t"><title id="c1t">Measurement uncertainty: 0.0405, 0.0118, 0.0035 at 100, 1,000 and 10,000 shots</title><line class="grid" x1="52" x2="400" y1="190.0" y2="190.0"/><text class="tick" x="44" y="194.0" text-anchor="end">0.00</text><line class="grid" x1="52" x2="400" y1="155.2" y2="155.2"/><text class="tick" x="44" y="159.2" text-anchor="end">0.01</text><line class="grid" x1="52" x2="400" y1="120.4" y2="120.4"/><text class="tick" x="44" y="124.4" text-anchor="end">0.02</text><line class="grid" x1="52" x2="400" y1="85.6" y2="85.6"/><text class="tick" x="44" y="89.6" text-anchor="end">0.03</text><line class="grid" x1="52" x2="400" y1="50.8" y2="50.8"/><text class="tick" x="44" y="54.8" text-anchor="end">0.04</text><line class="grid" x1="52" x2="400" y1="16.0" y2="16.0"/><text class="tick" x="44" y="20.0" text-anchor="end">0.05</text><line class="axis" x1="52" x2="400" y1="190" y2="190"/><text class="tick" x="52.0" y="210" text-anchor="middle">100</text><text class="tick" x="226.0" y="210" text-anchor="middle">1,000</text><text class="tick" x="400.0" y="210" text-anchor="middle">10,000</text><text class="tick" x="226.0" y="226" text-anchor="middle">measurement shots per prediction</text><path class="line" d="M52.0,49.1 L226.0,148.9 L400.0,177.8"/><g class="pt"><circle class="hit" cx="52.0" cy="49.1" r="14"/><circle class="dot" cx="52.0" cy="49.1" r="5"/><title>100 shots: 0.0405</title></g><g class="pt"><circle class="hit" cx="226.0" cy="148.9" r="14"/><circle class="dot" cx="226.0" cy="148.9" r="5"/><title>1,000 shots: 0.0118</title></g><g class="pt"><circle class="hit" cx="400.0" cy="177.8" r="14"/><circle class="dot" cx="400.0" cy="177.8" r="5"/><title>10,000 shots: 0.0035</title></g><text class="val" x="60.0" y="39.1" text-anchor="start">0.0405</text><text class="val" x="392.0" y="167.8" text-anchor="end">0.0035</text></svg></figure>
+        <figure class="chart-panel"><figcaption><strong>Calibration error (ECE)</strong><br><span>Gap between confidence and accuracy (lower = more honest)</span></figcaption><svg viewBox="0 0 420 230" role="img" aria-labelledby="c2t"><title id="c2t">Calibration error (ECE): 0.134, 0.144, 0.180 at 100, 1,000 and 10,000 shots</title><line class="grid" x1="52" x2="400" y1="190.0" y2="190.0"/><text class="tick" x="44" y="194.0" text-anchor="end">0.00</text><line class="grid" x1="52" x2="400" y1="146.5" y2="146.5"/><text class="tick" x="44" y="150.5" text-anchor="end">0.05</text><line class="grid" x1="52" x2="400" y1="103.0" y2="103.0"/><text class="tick" x="44" y="107.0" text-anchor="end">0.10</text><line class="grid" x1="52" x2="400" y1="59.5" y2="59.5"/><text class="tick" x="44" y="63.5" text-anchor="end">0.15</text><line class="grid" x1="52" x2="400" y1="16.0" y2="16.0"/><text class="tick" x="44" y="20.0" text-anchor="end">0.20</text><line class="axis" x1="52" x2="400" y1="190" y2="190"/><text class="tick" x="52.0" y="210" text-anchor="middle">100</text><text class="tick" x="226.0" y="210" text-anchor="middle">1,000</text><text class="tick" x="400.0" y="210" text-anchor="middle">10,000</text><text class="tick" x="226.0" y="226" text-anchor="middle">measurement shots per prediction</text><path class="line" d="M52.0,73.4 L226.0,64.7 L400.0,33.4"/><g class="pt"><circle class="hit" cx="52.0" cy="73.4" r="14"/><circle class="dot" cx="52.0" cy="73.4" r="5"/><title>100 shots: 0.134</title></g><g class="pt"><circle class="hit" cx="226.0" cy="64.7" r="14"/><circle class="dot" cx="226.0" cy="64.7" r="5"/><title>1,000 shots: 0.144</title></g><g class="pt"><circle class="hit" cx="400.0" cy="33.4" r="14"/><circle class="dot" cx="400.0" cy="33.4" r="5"/><title>10,000 shots: 0.180</title></g><text class="val" x="60.0" y="63.4" text-anchor="start">0.134</text><text class="val" x="392.0" y="23.4" text-anchor="end">0.180</text></svg></figure>
+      </div>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Shots</th><th>Accuracy</th><th>Mean confidence</th><th>ECE</th><th>Brier</th><th>NLL</th><th>Shot std</th></tr></thead>
+        <tbody>
+          <tr><td>100</td><td>0.62</td><td>0.69</td><td>0.134</td><td>0.369</td><td>0.533</td><td>0.0405</td></tr>
+          <tr><td>1,000</td><td>0.62</td><td>0.69</td><td>0.144</td><td>0.366</td><td>0.529</td><td>0.0118</td></tr>
+          <tr><td>10,000</td><td>0.58</td><td>0.69</td><td>0.180</td><td>0.368</td><td>0.531</td><td>0.0035</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted">One run on a simulator, QuantumUQ 0.4.1, PennyLane 0.45.1, Python 3.12. Because measurement shots are random, numbers change slightly from run to run; the pattern does not.</p>
+
+      <h3>How to read it</h3>
+      <ul>
+        <li><strong>More shots make the measurement more precise.</strong> The ShotBootstrap spread falls from 0.040 to 0.012 to 0.0035, about a factor of √10 for every tenfold increase in shots, as finite-shot statistics predict.</li>
+        <li><strong>More shots do not make the model more honest.</strong> The model is 69% confident on average at every shot budget but right only about 60% of the time, so it is overconfident. Calibration error stays between 0.13 and 0.18 and does not improve with shots; the differences between rows are test-set noise.</li>
+        <li><strong>What to do about it.</strong> A calibration gap is set by training: architecture, data and loss. Spending your hardware budget on more shots will not close it. QuantumUQ measures the gap; correcting it (for example with temperature scaling) is on the library's roadmap.</li>
+      </ul>
+      <p>This is the same distinction my research formalises: how many measurements a quantum model needs before its predictions can be trusted, and what more measurements cannot buy. See <a href="https://doi.org/10.48550/arxiv.2608.24891">measurement-budget allocation with finite-shot generalisation guarantees</a> and the <a href="quantum-technologies-for-security.html">quantum technologies for security</a> page.</p>
+
+      <h2>What QuantumUQ measures</h2>
+      <ul>
+        <li><strong>Uncertainty methods:</strong> <code>ShotBootstrap</code> (finite-shot measurement uncertainty), <code>DeepEnsemble</code> (model uncertainty across independently trained circuits), <code>NoiseProfile</code> (how predictions vary over repeated measurements and shot settings).</li>
+        <li><strong>Classification metrics:</strong> negative log-likelihood (<code>nll</code>), Brier score (<code>brier</code>), expected calibration error (<code>ece</code>), predictive entropy.</li>
+        <li><strong>Regression metrics:</strong> <code>rmse</code>, <code>gaussian_nll</code>.</li>
+        <li><strong>Backends:</strong> PennyLane QNodes, Qiskit samplers and estimators (including V2 primitives), through one <code>Predictor</code> interface.</li>
+        <li><strong>Benchmark suite:</strong> <code>quantumuq-benchmark</code> sweeps shot counts on reference datasets and reports accuracy and calibration, so a paper can cite a fixed benchmark.</li>
+      </ul>
+
+      <h2>Cite QuantumUQ</h2>
+      <pre class="code"><code>@article{Catak_2026,
+  title     = {QuantumUQ: A Library for Uncertainty Quantification in Quantum Machine Learning},
+  author    = {Catak, Ferhat Ozgur},
+  journal   = {Nordic Machine Intelligence},
+  volume    = {6},
+  number    = {1},
+  year      = {2026},
+  publisher = {University of Oslo},
+  doi       = {10.5617/nmi.13217}
+}</code></pre>
+
+      <nav class="see-also" aria-label="Related">
+        <p><strong>Related:</strong> <a href="software.html">All software and datasets</a> · <a href="quantum-technologies-for-security.html">Quantum technologies for security</a> · <a href="trustworthy-ai.html">Trustworthy AI</a></p>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Ferhat Ozgur Catak · Professor of Cyber Security · Department of Electrical Engineering and Computer Science, University of Stavanger, 4036 Stavanger, Norway</p>
+      <p><a href="mailto:f.ozgur.catak@uis.no">f.ozgur.catak@uis.no</a> · <a href="https://scholar.google.com/citations?user=qPzUoDYAAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://orcid.org/0000-0002-2434-9966" rel="me">ORCID</a> · <a href="https://github.com/ocatak" rel="me">GitHub</a> · <a href="https://www.linkedin.com/in/ozgurcatak/" rel="me">LinkedIn</a></p>
+      <p>© 2026 Ferhat Ozgur Catak · Last updated 29 November 2026 · Visitor statistics by Google Analytics · IP data by <a href="https://ipinfo.io">IPinfo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -65,6 +65,7 @@ main.wrap { padding-top: 36px; padding-bottom: 56px; }
 .intro { display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: start; }
 .intro img { border-radius: var(--radius); border: 1px solid var(--border); }
 .intro .role { font-size: 1.1rem; color: var(--muted); margin-bottom: 1em; }
+.intro .now { margin: -.3em 0 1em; padding: 9px 13px; background: var(--accent-weak); border-radius: var(--radius); font-size: .98rem; line-height: 1.5; }
 .lead { font-size: 1.1rem; }
 .profiles { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 0; list-style: none; font-size: .95rem; }
 .profiles li { margin: 0; }

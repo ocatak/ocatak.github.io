@@ -4,9 +4,9 @@
 
 Key facts:
 
-- Position: Professor of Cyber Security, University of Stavanger, Stavanger, Norway (since 2021).
+- Position: Professor of Cyber Security, University of Stavanger, Stavanger, Norway (since 2025; joined UiS in 2021 as Associate Professor).
 - Education: PhD in Informatics, Istanbul University (2014).
-- Earlier positions: TÜBİTAK BİLGEM, Türkiye: National Research Institute of Electronics and Cryptology (2010–2013, cryptography) and Cyber Security Institute (2013–2019, chief researcher, malware analysis and machine learning for security); NTNU Gjøvik (2019–2020, data privacy); Simula Research Laboratory, Oslo (2020–2021, uncertainty quantification in AI).
+- Earlier positions: TÜBİTAK BİLGEM, Türkiye: National Research Institute of Electronics and Cryptology (2011–2013, cryptography) and Cyber Security Institute (2013–2019, chief researcher, malware analysis and machine learning for security); NTNU Gjøvik (2019–2020, data privacy); Simula Research Laboratory, Oslo (2020–2021, uncertainty quantification in AI).
 - Recognition and service: IEEE Senior Member; Chair of the IEEE Communications Society Norway Chapter; listed in the Stanford University / Elsevier World's Top 2% Scientists list (2024).
 - Output: more than 110 publications; about 3,500 citations, h-index 32 (Google Scholar, November 2026).
 - Teaching at UiS: DAT505 Ethical Hacking (MSc), DAT250 Information and Software Security (BSc), DAT945 Secure and Robust AI Model Development (PhD), E-DAT301 Cyber Security (continuing education), DAT620 Project in Computer Science (MSc). Earlier: Ethical Hacking (Istanbul Şehir University), Malware Analysis (Bahçeşehir University), Machine Learning for Cyber Security (Gebze Technical University).
@@ -28,6 +28,7 @@ Research areas:
 - [Quantum technologies for security](https://www.ozgurcatak.net/quantum-technologies-for-security.html): quantum learning theory, QuantumUQ, QKD and post-quantum cryptography
 - [Trustworthy AI](https://www.ozgurcatak.net/trustworthy-ai.html): adversarial ML, uncertainty quantification, LLM security, privacy-preserving ML, book
 - [Publications](https://www.ozgurcatak.net/publications.html): complete list with DOIs
+- [QuantumUQ](https://www.ozgurcatak.net/quantumuq.html): what the library measures, a worked calibration example with results, and how to cite it
 - [Software and datasets](https://www.ozgurcatak.net/software.html): open-source code and datasets
 - [Teaching](https://www.ozgurcatak.net/teaching.html): courses at the University of Stavanger and supervision
 - [About](https://www.ozgurcatak.net/about.html): biography, career, talks, profiles, contact
@@ -38,7 +39,7 @@ Research areas:
 - [Mal-API-2019 dataset](https://github.com/ocatak/malware_api_class): API-call sequences of 7,107 Windows PE malware samples in eight families; created by Ferhat Ozgur Catak; data DOI [10.17632/w393cchcb7.2](https://doi.org/10.17632/w393cchcb7.2); described in arXiv:1905.01999
 - [Quantum statistical learning theory: concepts, regimes, and open problems](https://doi.org/10.1007/s11128-026-05356-1): Quantum Information Processing, 2026
 - [Measurement-budget allocation in quantum learning with finite-shot generalization guarantees](https://arxiv.org/abs/2608.24891): arXiv, 2026
-- [QuantumUQ](https://github.com/ocatak/QuantumUQ): uncertainty quantification library for quantum machine learning (Qiskit, PennyLane); [paper](https://doi.org/10.5617/nmi.13217)
+- [QuantumUQ](https://www.ozgurcatak.net/quantumuq.html): uncertainty quantification library for quantum machine learning (Qiskit, PennyLane); [paper](https://doi.org/10.5617/nmi.13217)
 - [Trustworthy AI: From Theory to Practice](https://digitalcommons.odu.edu/engtech_books/5/): book, 2024
 - [Uncertainty quantification in large language models through convex hull analysis](https://doi.org/10.1007/s44163-024-00200-w): Discover Artificial Intelligence, 2024
 - [Security concerns on machine learning solutions for 6G networks in mmWave beam prediction](https://doi.org/10.1016/j.phycom.2022.101626): Physical Communication, 2022

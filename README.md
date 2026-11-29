@@ -14,6 +14,7 @@ quantum-technologies-for-security.html     Research area 3 (incl. QuantumUQ)
 trustworthy-ai.html                        Research area 4 (incl. book)
 publications.html                          Full publication list (generated, see below)
 software.html                              Research software and datasets
+quantumuq.html                             QuantumUQ library page with a worked calibration example
 teaching.html                              Courses and supervision
 about.html                                 Bio, career, talks, profiles, contact
 404.html                                   Not-found page (used automatically by GitHub Pages)
@@ -23,6 +24,8 @@ llms.txt                                   Plain-text profile for AI assistants 
 robots.txt, sitemap.xml                    Crawler rules (AI crawlers explicitly allowed) and sitemap
 assets/css/style.css                       The only stylesheet (light and dark mode)
 assets/img/                                Portrait, book covers, Open Graph image, icons
+assets/code/                               Downloadable example scripts (QuantumUQ worked example)
+assets/js/visitor-network.js               Adds visitor network names to GA4 (IPinfo Lite)
 tools/update_publications.py               Publication-list updater
 ```
 
