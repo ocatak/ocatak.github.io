@@ -40,6 +40,7 @@ Research areas:
 - [Quantum statistical learning theory: concepts, regimes, and open problems](https://doi.org/10.1007/s11128-026-05356-1): Quantum Information Processing, 2026
 - [Measurement-budget allocation in quantum learning with finite-shot generalization guarantees](https://arxiv.org/abs/2608.24891): arXiv, 2026
 - [QuantumUQ](https://www.ozgurcatak.net/quantumuq.html): uncertainty quantification library for quantum machine learning (Qiskit, PennyLane); [paper](https://doi.org/10.5617/nmi.13217)
+- [PQC Readiness Lab](https://www.ozgurcatak.net/pqc-readiness-lab/): open-source testbed for evaluating post-quantum cryptography migration tools; [paper](https://arxiv.org/abs/2612.35590), arXiv, 2026
 - [Trustworthy AI: From Theory to Practice](https://digitalcommons.odu.edu/engtech_books/5/): book, 2024
 - [Uncertainty quantification in large language models through convex hull analysis](https://doi.org/10.1007/s44163-024-00200-w): Discover Artificial Intelligence, 2024
 - [Security concerns on machine learning solutions for 6G networks in mmWave beam prediction](https://doi.org/10.1016/j.phycom.2022.101626): Physical Communication, 2022

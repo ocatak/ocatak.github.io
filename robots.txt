@@ -24,3 +24,4 @@ User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://www.ozgurcatak.net/sitemap.xml
+Sitemap: https://www.ozgurcatak.net/pqc-readiness-lab/sitemap.xml
