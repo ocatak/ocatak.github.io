@@ -31,6 +31,13 @@ EXCLUDE = {
 EXCLUDE_TYPES = {"dataset", "paratext", "erratum", "peer-review", "other"}
 # Items OpenAlex does not index (added by hand). Same shape as an OpenAlex work.
 EXTRA = [
+    {"title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+     "publication_year": 2026, "publication_date": "2026-12-21",
+     "type": "preprint", "doi": "https://doi.org/10.48550/arxiv.2612.35590",
+     "primary_location": {"landing_page_url": "https://arxiv.org/abs/2612.35590",
+                          "source": {"display_name": "arXiv"}},
+     "authorships": [{"author": {"id": "https://openalex.org/" + "A5044259885", "display_name": "Ferhat Özgür Çatak"}},
+                     {"author": {"id": None, "display_name": "Murat Kuzlu"}}]},
     {"title": "Trustworthy AI: From Theory to Practice", "publication_year": 2024, "publication_date": "2024-03-01",
      "type": "book", "doi": None,
      "primary_location": {"landing_page_url": "https://digitalcommons.odu.edu/engtech_books/5/",
